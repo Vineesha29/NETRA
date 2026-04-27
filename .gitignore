@@ -1,0 +1,26 @@
+# Python env
+env/
+africa_env/
+
+# Logs and runs
+logs/
+runs/
+
+# Models
+*.pt
+*.onnx
+*.zip
+
+# Installers
+*.exe
+
+# Dataset files
+*.txt
+*.xlsx
+
+# Cache
+__pycache__/
+
+# Misc
+model_extracted/
+test/

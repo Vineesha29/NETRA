@@ -1,0 +1,11 @@
+# BIRDSAI Conservation Drones - Person-only fine-tune (Preprocessed)
+# Train : TrainReal + TrainSimulation (with Median Filter + CLAHE)
+# Val   : TestReal (held-out real footage, preprocessed)
+
+train: D:/NETRA/birdsai_train_preprocessed.txt
+val:   D:/NETRA/birdsai_val_preprocessed.txt
+
+nc: 1
+
+names:
+  0: person
